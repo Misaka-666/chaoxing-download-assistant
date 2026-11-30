@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#000000"
+    },
+    {
+      "name": "course_page",
+      "value": "#111315"
+    },
+    {
+      "name": "course_card",
+      "value": "#1C2024"
+    },
+    {
+      "name": "course_text",
+      "value": "#F0F2F4"
+    },
+    {
+      "name": "course_muted",
+      "value": "#B0B8BF"
+    },
+    {
+      "name": "course_action",
+      "value": "#3358D4"
+    },
+    {
+      "name": "course_back_bg",
+      "value": "#222D49"
+    },
+    {
+      "name": "course_back_text",
+      "value": "#BFCEFF"
+    }
+  ]
+}
