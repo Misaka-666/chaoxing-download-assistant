@@ -31,6 +31,42 @@
     {
       "name": "course_back_text",
       "value": "#3358D4"
+    },
+    {
+      "name": "catalog_accent",
+      "value": "#08667B"
+    },
+    {
+      "name": "catalog_tint",
+      "value": "#E3F4F6"
+    },
+    {
+      "name": "catalog_group",
+      "value": "#EBEFF2"
+    },
+    {
+      "name": "catalog_line",
+      "value": "#DCE1E5"
+    },
+    {
+      "name": "catalog_connector",
+      "value": "#C1CAD0"
+    },
+    {
+      "name": "catalog_tasks_bg",
+      "value": "#FDE7C2"
+    },
+    {
+      "name": "catalog_tasks_text",
+      "value": "#714003"
+    },
+    {
+      "name": "catalog_complete_bg",
+      "value": "#D9F4E6"
+    },
+    {
+      "name": "catalog_complete_text",
+      "value": "#1A6145"
     }
   ]
 }
